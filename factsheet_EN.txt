@@ -2,7 +2,7 @@ Sons of the Arena: Pollice Verso · Press Kit
 
 Turn-based hex tactics and gladiator school management
 
-Developer: Ruby Coconut (Dmitry), solo developer
+Developer: Ruby Coconut (Dmitry)
 Publisher: Self-published
 Release date: Summer 2027 · free demo early 2027 · Steam Next Fest June 2027
 Platforms: PC (Steam); Steam Deck support planned
@@ -54,6 +54,6 @@ One more layer of the tactics, and the one with the most fun in it. A formation 
 Will you bring the school to the great games, or watch it burn?
 
 ABOUT THE DEVELOPER
-Sons of the Arena is made by Ruby Coconut, which is one person, Dmitry, working on it full time. Before this game he spent 12 years in IT as a QA engineer, so the game gets tested the way he used to test other people's software. The game runs on his own engine on Java and libGDX, and the character animation is rotoscoped by hand.
+Sons of the Arena is made by Ruby Coconut, Dmitry, working on it full time. Before this game he spent 12 years in IT as a QA engineer, so the game gets tested the way he used to test other people's software. The game runs on his own engine on Java and libGDX, and the character animation is rotoscoped by hand.
 
 Press kit updated 19 October 2026
