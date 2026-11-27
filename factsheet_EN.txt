@@ -13,6 +13,7 @@ Languages: English; Russian and Simplified Chinese planned
 Content: 18+ on Steam: realistic blood and violence, finishers, dismemberment
 Engine: Own engine on Java / libGDX
 Steam page: https://store.steampowered.com/app/4686840/Sons_of_the_Arena_Pollice_Verso/
+Trailer: https://youtu.be/7jBmeuUnfh8
 YouTube: https://www.youtube.com/@RubyCoconutDev
 X: https://x.com/RubyCoconutDev
 Bluesky: https://bsky.app/profile/rubycoconut.bsky.social

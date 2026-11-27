@@ -13,6 +13,7 @@ Sons of the Arena: Pollice Verso · Пресс-кит
 Контент: 18+ в Steam: реалистичная кровь и насилие, добивания, расчленение
 Движок: Свой движок на Java / libGDX
 Страница в Steam: https://store.steampowered.com/app/4686840/Sons_of_the_Arena_Pollice_Verso/
+Трейлер: https://youtu.be/7jBmeuUnfh8
 YouTube: https://www.youtube.com/@RubyCoconutDev
 X: https://x.com/RubyCoconutDev
 Bluesky: https://bsky.app/profile/rubycoconut.bsky.social
